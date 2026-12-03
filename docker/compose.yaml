@@ -8,6 +8,7 @@ services:
       context: ..                     # ~/proint
       dockerfile: docker/Dockerfile   # ruta del Dockerfile relativa al contexto
     container_name: webserver
+    restart: always
     volumes:
       - ../app:/var/www/html          # bind mount del proyecto Laravel
       - ./certbot/certs:/etc/letsencrypt:ro

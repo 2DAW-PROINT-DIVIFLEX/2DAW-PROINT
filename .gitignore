@@ -34,3 +34,6 @@ Thumbs.db
 
 # Certificados privados de Certbot
 docker/certbot/certs/
+
+app/public/build/
+docker/certbot/dynu-credentials.ini
