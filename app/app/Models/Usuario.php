@@ -33,16 +33,27 @@ class Usuario extends Authenticatable
         ];
     }
 
+
+    public function cuentasSociales(): HasMany
+    {
+        return $this->hasMany(CuentaSocial::class,'usuario_id');
+    }
+
     public function grupos(): BelongsToMany
     {
         return $this->belongsToMany(
             Grupo::class,
             'grupo_usuario',
-            'id_usuario',
-            'id_grupo'
+            'usuario_id',
+            'grupo_id'
         )
         ->withPivot('rol')  // ESTO ES PARA LA RELACIÓN, EL ROL QUE TIENE EL USUARIO
         ->withTimestamps();
+    }
+
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(Usuario::class);
     }
 }
 
