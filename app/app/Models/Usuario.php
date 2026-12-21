@@ -39,6 +39,7 @@ class Usuario extends Authenticatable
         return $this->hasMany(CuentaSocial::class,'usuario_id');
     }
 
+
     public function grupos(): BelongsToMany
     {
         return $this->belongsToMany(
@@ -54,6 +55,16 @@ class Usuario extends Authenticatable
     public function user(): BelongsTo
     {
         return $this->belongsTo(Usuario::class);
+    }
+
+    public function pagosRealizados(): HasMany
+    {
+        return $this->hasMany(Pago::class,'pagador_id');
+    }
+
+     public function pagosRecibidos(): HasMany
+    {
+        return $this->hasMany(Pago::class,'receptor_id');
     }
 }
 

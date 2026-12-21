@@ -17,10 +17,12 @@ class Grupo extends Model
         return $this->belongsToMany(
             Usuario::class,
             'grupo_usuario',
-            'id_grupo',
-            'id_usuario'
+            'grupo_id',
+            'usuario_id'
         )
         ->withPivot('rol')  // ESTO ES PARA LA RELACIÓN, EL ROL QUE TIENE EL USUARIO
         ->withTimestamps();
     }
+ 
+    public funtion 
 }
