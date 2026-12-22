@@ -15,6 +15,9 @@
                     <x-nav-link :href="route('principal')" :active="request()->routeIs('principal')">
                         {{ __('Principal') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('grupos.index')" :active="request()->routeIs('grupos.*')">
+                        {{ __('Grupos') }}
+                    </x-nav-link>
                 </div>
             </div>
 
