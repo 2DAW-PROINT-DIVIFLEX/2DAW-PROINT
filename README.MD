@@ -17,7 +17,7 @@ Framework: Angular (con TypeScript)
 
 Estilos y UI: Tailwind CSS y Bootstrap
 
-###Backend
+### Backend
 
 Lenguaje: PHP
 
@@ -25,7 +25,7 @@ Framework: Laravel (REST API)
 
 Autenticación: JWT (JSON Web Tokens) y Laravel Socialite (OAuth 2.0 para login social)
 
-###Base de Datos
+### Base de Datos
 
 Sistema Gestor: PostgreSQL
 
